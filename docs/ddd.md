@@ -35,6 +35,7 @@
 - [AntonStoeckl/go-iddd](https://github.com/AntonStoeckl/go-iddd) - showcase project for implementing DDD in Go
 - [EventStore/training-advanced-go](https://github.com/EventStore/training-advanced-go)
 - [gohiei/go-ddd-demo](https://github.com/gohiei/go-ddd-demo) - Implement of Domain-Driven Design and Clean Architecture by Golang
+- [i4erkasov/go-ddd-cqrs](https://github.com/i4erkasov/go-ddd-cqrs) - A sample project demonstrating Domain-Driven Design (DDD) and Command Query Responsibility Segregation (CQRS) in Go
 
 ## 📚 Books
 - [Go with the Domain](https://threedots.tech/go-with-the-domain/) - Free e-book on Building Modern Business Software in Go
