@@ -9,6 +9,8 @@
 - [EventStoreDB Vs Kafka](https://domaincentric.net/blog/eventstoredb-vs-kafka)
 - [Go EventSourcing and CQRS with PostgreSQL, Kafka, MongoDB and ElasticSearch](https://dev.to/aleksk1ng/go-eventsourcing-and-cqrs-with-postgresql-kafka-mongodb-and-elasticsearch-44d7)
 - [Live Projections for Read Models with Event Sourcing and CQRS](https://medium.com/@TonyBologni/live-projections-for-read-models-with-event-sourcing-and-cqrs-42dd18b19fd0)
+- [Event Sourcing and AI](https://www.eventsourcing.ai/)
+
 ## Libraries
 - [looplab/eventhorizon](https://github.com/looplab/eventhorizon) - Event Sourcing for Go!
 - [bruth/rita](https://github.com/bruth/rita) - Toolkit for event-centric and reactive patterns leveraging https://nats.io.
