@@ -43,6 +43,7 @@
 - [How To Code in Go - DigitalOcean](https://www.digitalocean.com/community/tutorial_series/how-to-code-in-go)
 - [Libraries you use most of your projects?](https://www.reddit.com/r/golang/comments/yjzeid/libraries_you_use_most_of_your_projects/)
 - [TannerGabriel/learning-go](https://github.com/TannerGabriel/learning-go) - Projects, Algorithms and data structures implemented in Golang with explanations and links to further readings
+- [matdev83/golang-curated-agent-skills](https://github.com/matdev83/golang-curated-agent-skills) - Curated portable Go agent skills for Claude Code, Codex, Cursor and OpenCode — 44 SKILL.md workflows for idiomatic Go (concurrency, testing, error handling, gRPC, observability and more).
 
 ## Courses
 - [Go: Getting Started - Pluralsight](https://www.pluralsight.com/courses/getting-started-with-go)
